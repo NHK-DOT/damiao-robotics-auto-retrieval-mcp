@@ -49,7 +49,12 @@ def inspect():
             for h in entry["hooks"]:
                 if "hook.py" in h.get("command", "") and any(
                     k in h.get("command", "").lower()
-                    for k in ("roboticskb", "robotics-kb", "robotics_kb")
+                    for k in (
+                        "roboticskb",
+                        "robotics-kb",
+                        "robotics_kb",
+                        "damiao-robotics-auto-retrieval-mcp",
+                    )
                 ):
                     print("hook", h["eventName"], h["enabled"], h["trustStatus"], h["sourcePath"])
         result = request(3, "mcpServerStatus/list", {})

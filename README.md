@@ -1,6 +1,10 @@
-# Robotics KB MCP · 机器人学笔记本地检索
+# 达妙机器人自动检索 MCP
 
-在支持 MCP 的客户端里搜索《机器人学笔记》，按 PDF 页码阅读原文，放大查看公式和插图。检索在本机运行，无需向量数据库服务、模型密钥或在线 Embedding。
+**Damiao Robotics Auto-Retrieval MCP**
+
+让 AI 助手在本地检索达妙科技的 4,537 页《机器人学笔记》，返回相关段落和 PDF 页码，放大查看公式与插图。启用[可选的对话集成](#可选的对话集成)后，提问时可自动检索并附上原文片段。
+
+建库和检索都在本机完成，无需模型密钥、在线嵌入服务或独立的向量数据库。
 
 > 这是一个独立的社区工具。仓库只提供程序及测试，不分发原书、逐页文本或索引。请自行取得有权使用的 PDF。开发和验证使用的是 gpf 的《机器人学笔记》（达妙科技，0.1 版，4,537 页）。
 
@@ -23,8 +27,8 @@
 1. 克隆项目，在项目目录创建虚拟环境并安装依赖。
 
    ```powershell
-   git clone https://github.com/NHK-DOT/robotics-kb-mcp.git
-   cd robotics-kb-mcp
+   git clone https://github.com/NHK-DOT/damiao-robotics-auto-retrieval-mcp.git
+   cd damiao-robotics-auto-retrieval-mcp
    python -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
@@ -57,8 +61,8 @@
    {
      "mcpServers": {
        "robotics_kb": {
-         "command": "C:/projects/robotics-kb-mcp/.venv/Scripts/python.exe",
-         "args": ["-E", "-s", "-B", "-X", "utf8", "C:/projects/robotics-kb-mcp/server.py"]
+         "command": "C:/projects/damiao-robotics-auto-retrieval-mcp/.venv/Scripts/python.exe",
+         "args": ["-E", "-s", "-B", "-X", "utf8", "C:/projects/damiao-robotics-auto-retrieval-mcp/server.py"]
        }
      }
    }
