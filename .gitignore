@@ -1,0 +1,27 @@
+# User-supplied material, cached pages and search indexes
+*.pdf
+*.PDF
+*.sqlite*
+*.db
+*.db-*
+*.pdf.*
+pages/
+math/
+data/
+
+# Local configuration and generated files
+.env
+.env.*
+.mcp.json
+.mcp/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
